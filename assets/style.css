@@ -180,7 +180,8 @@ code { font-family: var(--font-mono); font-size: .88em; background: var(--sunken
 .slide-tabs a[aria-current="true"] { background: var(--accent-fill); color: var(--on-accent); }
 .slide-tabs a[aria-current="true"] .num { color: var(--on-accent); }
 .slide-tabs .num { font-family: var(--font-mono); font-size: .74rem; font-weight: 400; color: var(--accent); font-variant-numeric: tabular-nums; }
-.slide-track { display: grid; grid-auto-flow: column; grid-auto-columns: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
+/* On a short window the picture gets narrower, so the steps, the picture and its caption are on screen together */
+.slide-track { width: 100%; max-width: max(560px, calc((100dvh - 220px) * 1.6)); margin-inline: auto; display: grid; grid-auto-flow: column; grid-auto-columns: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
 .slide-track::-webkit-scrollbar { display: none; }
 .slide-track:focus-visible { outline-offset: 4px; border-radius: var(--radius-lg); }
 .slide { scroll-snap-align: start; scroll-margin-top: 150px; margin: 0; min-width: 0; display: grid; }
@@ -237,7 +238,7 @@ code { font-family: var(--font-mono); font-size: .88em; background: var(--sunken
 .block-body { min-width: 0; display: grid; gap: 18px; }
 .block-body > p { margin: 0; max-width: var(--measure); color: var(--ink-2); }
 .stack-rows { list-style: none; padding: 0 22px; margin: 0; display: grid; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
-.stack-rows > li { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr) minmax(0, 15rem); gap: 4px 24px; padding: 14px 0; margin: 0; }
+.stack-rows > li { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 2fr) minmax(0, 1.2fr); gap: 4px 24px; padding: 14px 0; margin: 0; }
 .stack-rows > li + li { border-top: 1px solid var(--line); }
 .stack-rows p { margin: 0; }
 .stack-tool { font-weight: 600; color: var(--ink); }
@@ -259,12 +260,21 @@ code { font-family: var(--font-mono); font-size: .88em; background: var(--sunken
   .slide-tabs .tab-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
   .slide-tabs .num { font-size: .82rem; color: inherit; }
 }
-@media (max-width: 480px) {
-  .site-nav a.nav-gh { display: none; }
+@media (max-width: 1100px) {
+  .flow { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 960px) {
   .stack-rows > li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
-  .flow { grid-auto-flow: row; grid-auto-columns: auto; }
+}
+@media (max-width: 640px) {
+  .flow { grid-template-columns: minmax(0, 1fr); }
+}
+/* On a phone every step fits in the control, so none is cut off at the edge */
+@media (max-width: 480px) {
+  .site-nav a.nav-gh { display: none; }
+  .slide-tabs { width: 100%; gap: 2px; }
+  .slide-tabs li { flex: 1 1 0; min-width: 0; }
+  .slide-tabs a { justify-content: center; padding: 8px 0; }
 }
 @media (max-width: 820px) {
   html { scroll-padding-top: 16px; }
