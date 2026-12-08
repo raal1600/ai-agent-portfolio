@@ -6,60 +6,53 @@
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.dataset.theme=t}catch(e){}})();</script>
 <title>RobotOps Twin · Rami Halabi</title>
 <meta name="description" content="A deterministic simulator for a warehouse robot cell, built to rehearse what happens when the robot and the software disagree.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap">
+<link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script src="../assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
 <header class="site-header"><div class="wrap">
-<p class="brand-line"><a class="brand" href="../index.html">Rami Halabi</a><span class="brand-role">Software developer · Stockholm</span></p>
+<p class="brand-line"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">RH</span>Rami Halabi</a><span class="brand-role">Software developer · Stockholm</span></p>
 <nav class="site-nav" aria-label="Main">
 <a href="../index.html">Products</a>
 <a href="../stack.html">Stack</a>
-<a href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a>
-<a href="https://github.com/raal1600">GitHub</a>
+<a class="nav-gh" href="https://github.com/raal1600">GitHub</a>
+<a class="nav-cta" href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a>
 <button class="theme-toggle" type="button" data-theme-toggle><svg class="icon-sun" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="icon-moon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span data-theme-label>Light mode</span></button>
 </nav>
 </div></header>
 <main id="content">
 <div class="wrap">
-<section class="product-hero has-media" aria-labelledby="title">
-<div class="hero-text">
+<section class="hero product-hero" aria-labelledby="title">
 <p class="eyebrow"><a href="../index.html#simulation">Simulation and robotics</a></p>
 <h1 id="title">RobotOps Twin</h1>
 <p class="lead">A deterministic simulator for a warehouse robot cell, built to rehearse what happens when the robot and the software disagree.</p>
-<p class="hero-actions"><a class="button" href="#demo">See the demo</a></p>
-</div>
-<a class="hero-media" href="#demo" tabindex="-1" aria-hidden="true"><img src="../assets/products/thumbs/robotops-twin.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+</section>
+<section id="how" aria-label="How it works"><div class="slides" data-slides><ol class="slide-tabs" aria-label="Steps"><li><a href="#slide-1" aria-current="true"><span class="num">01</span><span class="tab-title">New test</span></a></li><li><a href="#slide-2"><span class="num">02</span><span class="tab-title">Durable workflow</span></a></li><li><a href="#slide-3"><span class="num">03</span><span class="tab-title">Simulated cell</span></a></li><li><a href="#slide-4"><span class="num">04</span><span class="tab-title">Verification</span></a></li><li><a href="#slide-5"><span class="num">05</span><span class="tab-title">Investigation</span></a></li></ol><div class="slide-track" tabindex="0" role="group" aria-label="How RobotOps Twin works, step by step"><figure class="slide" id="slide-1"><img src="../assets/products/slides/robotops-twin-1.webp" alt="New test: Choose the cell, product and fault scenario." width="2000" height="1250" decoding="async"><figcaption><span class="num">01</span><strong>New test</strong><span class="cap">Choose the cell, product and fault scenario</span></figcaption></figure><figure class="slide" id="slide-2"><img src="../assets/products/slides/robotops-twin-2.webp" alt="Durable workflow: Plans the pick, sends commands, records every step." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">02</span><strong>Durable workflow</strong><span class="cap">Plans the pick, sends commands, records every step</span></figcaption></figure><figure class="slide" id="slide-3"><img src="../assets/products/slides/robotops-twin-3.webp" alt="Simulated cell: Blender scene with six tools and injected faults." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">03</span><strong>Simulated cell</strong><span class="cap">Blender scene with six tools and injected faults</span></figcaption></figure><figure class="slide" id="slide-4"><img src="../assets/products/slides/robotops-twin-4.webp" alt="Verification: Fresh observation checks the result." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">04</span><strong>Verification</strong><span class="cap">Fresh observation checks the result</span></figcaption></figure><figure class="slide" id="slide-5"><img src="../assets/products/slides/robotops-twin-5.webp" alt="Investigation: The operator reconciles before the next pick." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">05</span><strong>Investigation</strong><span class="cap">The operator reconciles before the next pick</span></figcaption></figure></div></div></section>
+<section class="section about" id="problem" aria-labelledby="problem-title">
+<div><div class="section-head"><h2 id="problem-title">Problem and idea</h2></div><div class="prose"><p>When a robot finishes a pick but its confirmation is lost, the warehouse system cannot tell whether the order is done. Cases like this are rare, and expensive to reproduce on real hardware.</p><p>The idea: simulate the cell deterministically, inject faults on purpose, and make the operator confirm the outcome with fresh evidence before the workflow moves on.</p></div></div>
 <dl class="facts">
 <div><dt>When</dt><dd class="date">Oct 2026</dd></div>
 <div><dt>Status</dt><dd>Acceptance criteria met at an audited revision</dd></div>
 <div><dt>Source</dt><dd>Public source (link on request)</dd></div>
-<div><dt>Stack</dt><dd><ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>RabbitMQ</li><li>OPC UA</li><li>Blender</li></ul></dd></div>
+<div id="stack"><dt>Stack</dt><dd><ul class="tags"><li>Python 3.13</li><li>FastAPI</li><li>Pydantic</li><li>psycopg</li><li>PostgreSQL</li><li>RabbitMQ</li><li>asyncua (OPC UA)</li><li>WebSockets</li><li>Blender</li><li>Playwright</li><li>uv</li></ul></dd></div>
 </dl>
 </section>
-</div>
-<nav class="page-index" aria-label="On this page"><div class="wrap"><ol><li><a href="#problem">Problem</a></li><li><a href="#how">How it works</a></li><li><a href="#demo">Demo</a></li><li><a href="#built">What I built</a></li><li><a href="#stack">Stack</a></li><li><a href="#quality">Evidence</a></li><li><a href="#limits">Limits</a></li></ol></div></nav>
-<div class="wrap">
-<section class="block" id="problem" aria-labelledby="problem-title"><h2 id="problem-title">Problem and idea</h2><div class="block-body"><p>When a robot finishes a pick but its confirmation is lost, the warehouse system cannot tell whether the order is done. Cases like this are rare, and expensive to reproduce on real hardware.</p><p>The idea: simulate the cell deterministically, inject faults on purpose, and make the operator confirm the outcome with fresh evidence before the workflow moves on.</p></div></section>
-<section class="block" id="how" aria-labelledby="how-title"><h2 id="how-title">How it works</h2><div class="block-body"><ol class="flow" aria-label="Diagram: how RobotOps Twin works"><li><strong>New test</strong><span>Choose the cell, product and fault scenario</span></li><li><strong>Durable workflow</strong><span>Plans the pick, sends commands, records every step</span></li><li><strong>Simulated cell</strong><span>Blender scene with six tools and injected faults</span></li><li><strong>Verification</strong><span>Fresh observation checks the result</span></li><li><strong>Investigation</strong><span>The operator reconciles before the next pick</span></li></ol></div></section>
-<section class="block" id="demo" aria-labelledby="demo-title"><h2 id="demo-title">Demo</h2><div class="block-body"><figure class="shot"><a class="shot-link" href="../assets/products/robotops-cell.jpg"><img src="../assets/products/robotops-cell.jpg" alt="Simulator workspace showing a scenario panel next to a 3D view of the robot cell." loading="lazy" decoding="async"></a><figcaption>Running a pick. The left panel explains the selected scenario; the replay shows the cell in 3D.</figcaption></figure><figure class="shot"><a class="shot-link" href="../assets/products/robotops-investigation.jpg"><img src="../assets/products/robotops-investigation.jpg" alt="Investigation panel for an uncertain result, showing the original command record and the sensor report section." loading="lazy" decoding="async"></a><figcaption>Investigating an uncertain result. The command record alone does not confirm the order, so the next pick is paused until it is reconciled.</figcaption></figure></div></section>
-<section class="block" id="built" aria-labelledby="built-title"><h2 id="built-title">What I built</h2><div class="block-body"><ul><li>A FastAPI and WebSocket backend over a durable workflow in PostgreSQL and RabbitMQ.</li><li>An OPC UA interface to the simulated cell.</li><li>A synthetic robot cell in Blender with six product families, six tools and three camera views, replayed read-only in the browser.</li><li>The investigation flow: what happened, the evidence, and manual inspection, kept separate from possible explanations.</li><li>A Windows desktop app for the same workspace.</li></ul></div></section>
-<section class="block" id="stack" aria-labelledby="stack-title"><h2 id="stack-title">Stack</h2><div class="block-body"><ul class="tags"><li>Python 3.13</li><li>FastAPI</li><li>Pydantic</li><li>psycopg</li><li>PostgreSQL</li><li>RabbitMQ</li><li>asyncua (OPC UA)</li><li>WebSockets</li><li>Blender</li><li>Playwright</li><li>uv</li></ul></div></section>
-<section class="block" id="quality" aria-labelledby="quality-title"><h2 id="quality-title">Quality evidence</h2><div class="block-body"><ul class="checklist"><li>Two clean 831-case test runs on Linux and all 169 required acceptance criteria met at the audited revision.</li><li>About 11,000 lines of tests, including runs against real Blender, PostgreSQL and RabbitMQ.</li><li>Linux and Windows CI with ruff, mypy, bandit and pip-audit.</li></ul></div></section>
-<section class="block" id="limits" aria-labelledby="limits-title"><h2 id="limits-title">Current limits</h2><div class="block-body"><ul><li>The cell is synthetic and based on public sources. It is not connected to real robot hardware.</li><li>Only one robot cell can be selected today, although the registry supports more.</li></ul></div></section>
+<section class="section panels" aria-label="Details">
+<div class="panel" id="built"><h2>What I built</h2><ul><li>A FastAPI and WebSocket backend over a durable workflow in PostgreSQL and RabbitMQ.</li><li>An OPC UA interface to the simulated cell.</li><li>A synthetic robot cell in Blender with six product families, six tools and three camera views, replayed read-only in the browser.</li><li>The investigation flow: what happened, the evidence, and manual inspection, kept separate from possible explanations.</li><li>A Windows desktop app for the same workspace.</li></ul></div>
+<div class="panel" id="quality"><h2>Quality evidence</h2><ul class="checklist"><li>Two clean 831-case test runs on Linux and all 169 required acceptance criteria met at the audited revision.</li><li>About 11,000 lines of tests, including runs against real Blender, PostgreSQL and RabbitMQ.</li><li>Linux and Windows CI with ruff, mypy, bandit and pip-audit.</li></ul></div>
+<div class="panel wide" id="limits"><h2>Current limits</h2><ul><li>The cell is synthetic and based on public sources. It is not connected to real robot hardware.</li><li>Only one robot cell can be selected today, although the registry supports more.</li></ul></div>
+</section>
 <nav class="next-links" aria-label="More products">
-<a class="next-link" href="rigforge.html"><span>Previous</span>RigForge</a>
+<a class="next-link" href="coaching-portal.html"><span>Previous</span>Coaching portal</a>
 <a class="next-link next" href="pi-agent-harness.html"><span>Next</span>SoherAgent</a>
 </nav>
 </div>
 </main>
 <footer class="site-footer"><div class="wrap">
 <p><span class="brand-small">Rami Halabi</span> · Software developer, Stockholm</p>
-<nav class="footer-nav" aria-label="Footer"><a href="../index.html">All products</a><a href="../stack.html">Stack</a><a href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a><a href="https://github.com/raal1600">GitHub</a></nav>
+<nav class="footer-nav" aria-label="Footer"><a href="../index.html">Products</a><a href="../stack.html">Stack</a><a href="https://github.com/raal1600">GitHub</a><a href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a></nav>
 <p class="footer-note">Static site, no tracking.</p>
 </div></footer>
 </body>

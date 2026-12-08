@@ -6,51 +6,44 @@
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.dataset.theme=t}catch(e){}})();</script>
 <title>Private AI Datacenter · Rami Halabi</title>
 <meta name="description" content="A reference design for running AI workflows on premises, in 18 linked views from hardware to tenant offboarding.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap">
+<link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script src="../assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
 <header class="site-header"><div class="wrap">
-<p class="brand-line"><a class="brand" href="../index.html">Rami Halabi</a><span class="brand-role">Software developer · Stockholm</span></p>
+<p class="brand-line"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">RH</span>Rami Halabi</a><span class="brand-role">Software developer · Stockholm</span></p>
 <nav class="site-nav" aria-label="Main">
 <a href="../index.html">Products</a>
 <a href="../stack.html">Stack</a>
-<a href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a>
-<a href="https://github.com/raal1600">GitHub</a>
+<a class="nav-gh" href="https://github.com/raal1600">GitHub</a>
+<a class="nav-cta" href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a>
 <button class="theme-toggle" type="button" data-theme-toggle><svg class="icon-sun" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="icon-moon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span data-theme-label>Light mode</span></button>
 </nav>
 </div></header>
 <main id="content">
 <div class="wrap">
-<section class="product-hero has-media" aria-labelledby="title">
-<div class="hero-text">
+<section class="hero product-hero" aria-labelledby="title">
 <p class="eyebrow"><a href="../index.html#architecture">Architecture</a></p>
 <h1 id="title">Private AI Datacenter</h1>
 <p class="lead">A reference design for running AI workflows on premises, in 18 linked views from hardware to tenant offboarding.</p>
-<p class="hero-actions"><a class="button" href="#demo">See the demo</a></p>
-</div>
-<a class="hero-media" href="#demo" tabindex="-1" aria-hidden="true"><img src="../assets/products/thumbs/private-ai-datacenter.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+</section>
+<section id="how" aria-label="How it works"><div class="slides" data-slides><ol class="slide-tabs" aria-label="Steps"><li><a href="#slide-1" aria-current="true"><span class="num">01</span><span class="tab-title">Boundaries</span></a></li><li><a href="#slide-2"><span class="num">02</span><span class="tab-title">Platform</span></a></li><li><a href="#slide-3"><span class="num">03</span><span class="tab-title">AI control plane</span></a></li><li><a href="#slide-4"><span class="num">04</span><span class="tab-title">Execution gateway</span></a></li><li><a href="#slide-5"><span class="num">05</span><span class="tab-title">Operations</span></a></li></ol><div class="slide-track" tabindex="0" role="group" aria-label="How Private AI Datacenter works, step by step"><figure class="slide" id="slide-1"><img src="../assets/products/slides/private-ai-datacenter-1.webp" alt="Boundaries: Estate, networks and service ownership." width="2000" height="1250" decoding="async"><figcaption><span class="num">01</span><strong>Boundaries</strong><span class="cap">Estate, networks and service ownership</span></figcaption></figure><figure class="slide" id="slide-2"><img src="../assets/products/slides/private-ai-datacenter-2.webp" alt="Platform: VMware with tenant isolation." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">02</span><strong>Platform</strong><span class="cap">VMware with tenant isolation</span></figcaption></figure><figure class="slide" id="slide-3"><img src="../assets/products/slides/private-ai-datacenter-3.webp" alt="AI control plane: Local models and durable workflow state." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">03</span><strong>AI control plane</strong><span class="cap">Local models and durable workflow state</span></figcaption></figure><figure class="slide" id="slide-4"><img src="../assets/products/slides/private-ai-datacenter-4.webp" alt="Execution gateway: Scoped credentials and approvals." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">04</span><strong>Execution gateway</strong><span class="cap">Scoped credentials and approvals</span></figcaption></figure><figure class="slide" id="slide-5"><img src="../assets/products/slides/private-ai-datacenter-5.webp" alt="Operations: Patching, backups, incidents and break-glass." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">05</span><strong>Operations</strong><span class="cap">Patching, backups, incidents and break-glass</span></figcaption></figure></div></div></section>
+<section class="section about" id="problem" aria-labelledby="problem-title">
+<div><div class="section-head"><h2 id="problem-title">Problem and idea</h2></div><div class="prose"><p>Organisations want AI to help run their infrastructure, but they cannot send data out or let the AI hold broad credentials.</p><p>The idea: keep customer traffic, estate management and AI inference on separate planes, and let the AI act only through a gateway that scopes every credential and records every request.</p></div></div>
 <dl class="facts">
 <div><dt>When</dt><dd class="date">Sep 2026</dd></div>
 <div><dt>Status</dt><dd>Reference design; not deployed</dd></div>
 <div><dt>Source</dt><dd><a href="https://github.com/raal1600/private-ai-datacenter">Public source</a></dd></div>
-<div><dt>Stack</dt><dd><ul class="tags"><li>Mermaid</li><li>HTML</li><li>JavaScript</li><li>Python</li></ul></dd></div>
+<div id="stack"><dt>Stack</dt><dd><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Mermaid</li><li>SVG</li><li>Python</li><li>GitHub Actions</li><li>GitHub Pages</li></ul></dd></div>
 </dl>
 </section>
-</div>
-<nav class="page-index" aria-label="On this page"><div class="wrap"><ol><li><a href="#problem">Problem</a></li><li><a href="#how">How it works</a></li><li><a href="#demo">Demo</a></li><li><a href="#built">What I built</a></li><li><a href="#stack">Stack</a></li><li><a href="#quality">Evidence</a></li><li><a href="#limits">Limits</a></li></ol></div></nav>
-<div class="wrap">
-<section class="block" id="problem" aria-labelledby="problem-title"><h2 id="problem-title">Problem and idea</h2><div class="block-body"><p>Organisations want AI to help run their infrastructure, but they cannot send data out or let the AI hold broad credentials.</p><p>The idea: keep customer traffic, estate management and AI inference on separate planes, and let the AI act only through a gateway that scopes every credential and records every request.</p></div></section>
-<section class="block" id="how" aria-labelledby="how-title"><h2 id="how-title">How it works</h2><div class="block-body"><ol class="flow" aria-label="Diagram: how Private AI Datacenter works"><li><strong>Boundaries</strong><span>Estate, networks and service ownership</span></li><li><strong>Platform</strong><span>VMware with tenant isolation</span></li><li><strong>AI control plane</strong><span>Local models and durable workflow state</span></li><li><strong>Execution gateway</strong><span>Scoped credentials and approvals</span></li><li><strong>Operations</strong><span>Patching, backups, incidents and break-glass</span></li></ol></div></section>
-<section class="block" id="demo" aria-labelledby="demo-title"><h2 id="demo-title">Demo</h2><div class="block-body"><figure class="shot"><a class="shot-link" href="../assets/products/datacenter-explorer.jpg"><img src="../assets/products/datacenter-explorer.jpg" alt="Architecture explorer with a list of views on the left and the estate boundaries diagram on the right." loading="lazy" decoding="async"></a><figcaption>The explorer: grouped views, design notes, Mermaid source, and SVG export for every diagram.</figcaption></figure><p><a href="https://raal1600.github.io/private-ai-datacenter/">Open the explorer</a></p></div></section>
-<section class="block" id="built" aria-labelledby="built-title"><h2 id="built-title">What I built</h2><div class="block-body"><ul><li>18 editable Mermaid diagrams, each with design notes and source references.</li><li>A self-contained explorer with search, zoom and pan, fullscreen and exports, and no framework, backend or tracking.</li><li>A hardware memory worksheet, an automation acceptance catalogue and an offline ZIP.</li></ul></div></section>
-<section class="block" id="stack" aria-labelledby="stack-title"><h2 id="stack-title">Stack</h2><div class="block-body"><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Mermaid</li><li>SVG</li><li>Python</li><li>GitHub Actions</li><li>GitHub Pages</li></ul></div></section>
-<section class="block" id="quality" aria-labelledby="quality-title"><h2 id="quality-title">Quality evidence</h2><div class="block-body"><ul class="checklist"><li>Structural validation and browser regression tests run in CI before publishing.</li><li>Rendered SVGs ship with a manifest of their Mermaid source hashes.</li></ul></div></section>
-<section class="block" id="limits" aria-labelledby="limits-title"><h2 id="limits-title">Current limits</h2><div class="block-body"><ul><li>A design only. Nothing is deployed, and the hardware figures are worksheet estimates.</li></ul></div></section>
+<section class="section panels" aria-label="Details">
+<div class="panel" id="built"><h2>What I built</h2><ul><li>18 editable Mermaid diagrams, each with design notes and source references.</li><li>A self-contained explorer with search, zoom and pan, fullscreen and exports, and no framework, backend or tracking.</li><li>A hardware memory worksheet, an automation acceptance catalogue and an offline ZIP.</li></ul></div>
+<div class="panel" id="quality"><h2>Quality evidence</h2><ul class="checklist"><li>Structural validation and browser regression tests run in CI before publishing.</li><li>Rendered SVGs ship with a manifest of their Mermaid source hashes.</li></ul></div>
+<div class="panel wide" id="limits"><h2>Current limits</h2><ul><li>A design only. Nothing is deployed, and the hardware figures are worksheet estimates.</li></ul></div>
+</section>
 <nav class="next-links" aria-label="More products">
 <a class="next-link" href="teaching-overlay.html"><span>Previous</span>Blender Teaching Overlay</a>
 <a class="next-link next" href="survey-map.html"><span>Next</span>Bilingual survey map</a>
@@ -59,7 +52,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <p><span class="brand-small">Rami Halabi</span> · Software developer, Stockholm</p>
-<nav class="footer-nav" aria-label="Footer"><a href="../index.html">All products</a><a href="../stack.html">Stack</a><a href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a><a href="https://github.com/raal1600">GitHub</a></nav>
+<nav class="footer-nav" aria-label="Footer"><a href="../index.html">Products</a><a href="../stack.html">Stack</a><a href="https://github.com/raal1600">GitHub</a><a href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a></nav>
 <p class="footer-note">Static site, no tracking.</p>
 </div></footer>
 </body>
