@@ -3,6 +3,10 @@ import html, sys
 from pathlib import Path
 
 ROOT = Path(sys.argv[1])
+# A short fingerprint of the stylesheet and the script. It goes into their links, so a browser that still holds
+# an older copy fetches the new one together with the new page.
+import hashlib
+ASSET_VERSION = hashlib.sha256(b''.join((ROOT / 'assets' / n).read_bytes() for n in ('style.css', 'site.js'))).hexdigest()[:10]
 LINKEDIN = 'https://www.linkedin.com/in/rami-halabi-2a5573195/'
 GITHUB = 'https://github.com/raal1600'
 e = html.escape
@@ -277,8 +281,8 @@ def head(title, description, depth, extra=''):
 <title>{e(title)}</title>
 <meta name="description" content="{e(description)}">
 <link rel="preload" href="{up}assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{up}assets/style.css">
-<script src="{up}assets/site.js" defer></script>{extra}
+<link rel="stylesheet" href="{up}assets/style.css?v={ASSET_VERSION}">
+<script src="{up}assets/site.js?v={ASSET_VERSION}" defer></script>{extra}
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
