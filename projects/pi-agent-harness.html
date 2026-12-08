@@ -6,285 +6,53 @@
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.dataset.theme=t}catch(e){}})();</script>
 <title>SoherAgent · Rami Halabi</title>
 <meta name="description" content="A governed delivery harness for coding agents: an exact authorized batch, leased work, independent review and hard stops.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap">
+<link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script src="../assets/site.js" defer></script>
-<noscript><style>.demo-tabs{display:none}.demo-panel[hidden]{display:grid!important}</style></noscript>
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
 <header class="site-header"><div class="wrap">
-<p class="brand-line"><a class="brand" href="../index.html">Rami Halabi</a><span class="brand-role">Software developer · Stockholm</span></p>
+<p class="brand-line"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">RH</span>Rami Halabi</a><span class="brand-role">Software developer · Stockholm</span></p>
 <nav class="site-nav" aria-label="Main">
 <a href="../index.html">Products</a>
-<a href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a>
-<a href="https://github.com/raal1600">GitHub</a>
+<a href="../stack.html">Stack</a>
+<a class="nav-gh" href="https://github.com/raal1600">GitHub</a>
+<a class="nav-cta" href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a>
 <button class="theme-toggle" type="button" data-theme-toggle><svg class="icon-sun" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="icon-moon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span data-theme-label>Light mode</span></button>
 </nav>
 </div></header>
 <main id="content">
 <div class="wrap">
-<section class="product-hero has-media" aria-labelledby="title">
-<div class="hero-text">
+<section class="hero product-hero" aria-labelledby="title">
 <p class="eyebrow"><a href="../index.html#agents">AI agent tooling</a></p>
 <h1 id="title">SoherAgent</h1>
 <p class="lead">A governed delivery harness for coding agents: an exact authorized batch, leased work, independent review and hard stops.</p>
-<p class="hero-actions"><a class="button" href="#demo">See the demo</a></p>
-</div>
-<a class="hero-media" href="#demo" tabindex="-1" aria-hidden="true"><img src="../assets/products/thumbs/pi-agent-harness.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+</section>
+<section id="how" aria-label="How it works"><div class="slides" data-slides><ol class="slide-tabs" aria-label="Steps"><li><a href="#slide-1" aria-current="true"><span class="num">01</span><span class="tab-title">Idea</span></a></li><li><a href="#slide-2"><span class="num">02</span><span class="tab-title">Ask</span></a></li><li><a href="#slide-3"><span class="num">03</span><span class="tab-title">Spec</span></a></li><li><a href="#slide-4"><span class="num">04</span><span class="tab-title">Tickets</span></a></li><li><a href="#slide-5"><span class="num">05</span><span class="tab-title">Reviewer</span></a></li><li><a href="#slide-6"><span class="num">06</span><span class="tab-title">Authorize</span></a></li><li><a href="#slide-7"><span class="num">07</span><span class="tab-title">Deliver</span></a></li><li><a href="#slide-8"><span class="num">08</span><span class="tab-title">Review</span></a></li><li><a href="#slide-9"><span class="num">09</span><span class="tab-title">Stop</span></a></li><li><a href="#slide-10"><span class="num">10</span><span class="tab-title">Verify</span></a></li></ol><div class="slide-track" tabindex="0" role="group" aria-label="How SoherAgent works, step by step"><figure class="slide" id="slide-1"><img src="../assets/products/slides/pi-agent-harness-1.webp" alt="Idea: The idea becomes a note you can review." width="2000" height="1250" decoding="async"><figcaption><span class="num">01</span><strong>Idea</strong><span class="cap">The idea becomes a note you can review</span></figcaption></figure><figure class="slide" id="slide-2"><img src="../assets/products/slides/pi-agent-harness-2.webp" alt="Ask: It explains, then asks one question." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">02</span><strong>Ask</strong><span class="cap">It explains, then asks one question</span></figcaption></figure><figure class="slide" id="slide-3"><img src="../assets/products/slides/pi-agent-harness-3.webp" alt="Spec: A specification with traceability." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">03</span><strong>Spec</strong><span class="cap">A specification with traceability</span></figcaption></figure><figure class="slide" id="slide-4"><img src="../assets/products/slides/pi-agent-harness-4.webp" alt="Tickets: You approve the ticket plan." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">04</span><strong>Tickets</strong><span class="cap">You approve the ticket plan</span></figcaption></figure><figure class="slide" id="slide-5"><img src="../assets/products/slides/pi-agent-harness-5.webp" alt="Reviewer: A separate agent is chosen to review." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">05</span><strong>Reviewer</strong><span class="cap">A separate agent is chosen to review</span></figcaption></figure><figure class="slide" id="slide-6"><img src="../assets/products/slides/pi-agent-harness-6.webp" alt="Authorize: You arm exactly one batch." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">06</span><strong>Authorize</strong><span class="cap">You arm exactly one batch</span></figcaption></figure><figure class="slide" id="slide-7"><img src="../assets/products/slides/pi-agent-harness-7.webp" alt="Deliver: A restricted worker under a lease." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">07</span><strong>Deliver</strong><span class="cap">A restricted worker under a lease</span></figcaption></figure><figure class="slide" id="slide-8"><img src="../assets/products/slides/pi-agent-harness-8.webp" alt="Review: An independent, read-only check." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">08</span><strong>Review</strong><span class="cap">An independent, read-only check</span></figcaption></figure><figure class="slide" id="slide-9"><img src="../assets/products/slides/pi-agent-harness-9.webp" alt="Stop: It halts at the batch boundary." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">09</span><strong>Stop</strong><span class="cap">It halts at the batch boundary</span></figcaption></figure><figure class="slide" id="slide-10"><img src="../assets/products/slides/pi-agent-harness-10.webp" alt="Verify: The captured test results." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">10</span><strong>Verify</strong><span class="cap">The captured test results</span></figcaption></figure></div></div></section>
+<section class="section about" id="problem" aria-labelledby="problem-title">
+<div><div class="section-head"><h2 id="problem-title">Problem and idea</h2></div><div class="prose"><p>Coding agents work fast, but without limits they commit, deploy or widen the scope on their own.</p><p>The idea: the agent can only act on a batch that a person authorized exactly. Work runs under a lease, an independent reviewer checks it, and the harness stops before anything that was not approved.</p></div></div>
 <dl class="facts">
 <div><dt>When</dt><dd class="date">Jul 2026</dd></div>
 <div><dt>Status</dt><dd>Working extension suite; private source</dd></div>
 <div><dt>Source</dt><dd>Private source, available for supervised review</dd></div>
-<div><dt>Stack</dt><dd><ul class="tags"><li>TypeScript</li><li>Node.js</li><li>Pi SDK</li><li>Obsidian</li></ul></dd></div>
+<div id="stack"><dt>Stack</dt><dd><ul class="tags"><li>TypeScript</li><li>Node.js</li><li>Pi Extension SDK</li><li>Obsidian</li><li>Node test runner</li></ul></dd></div>
 </dl>
 </section>
-</div>
-<nav class="page-index" aria-label="On this page"><div class="wrap"><ol><li><a href="#problem">Problem</a></li><li><a href="#how">How it works</a></li><li><a href="#demo">Demo</a></li><li><a href="#built">What I built</a></li><li><a href="#stack">Stack</a></li><li><a href="#quality">Evidence</a></li><li><a href="#limits">Limits</a></li></ol></div></nav>
-<div class="wrap">
-<section class="block" id="problem" aria-labelledby="problem-title"><h2 id="problem-title">Problem and idea</h2><div class="block-body"><p>Coding agents work fast, but without limits they commit, deploy or widen the scope on their own.</p><p>The idea: the agent can only act on a batch that a person authorized exactly. Work runs under a lease, an independent reviewer checks it, and the harness stops before anything that was not approved.</p></div></section>
-<section class="block" id="how" aria-labelledby="how-title"><h2 id="how-title">How it works</h2><div class="block-body"><ol class="flow" aria-label="Diagram: how SoherAgent works"><li><strong>Plan</strong><span>Idea, specification and tickets</span></li><li><strong>Authorize</strong><span>The person approves one exact batch</span></li><li><strong>Deliver</strong><span>Leased implementation with checkpoints</span></li><li><strong>Review</strong><span>An independent reviewer checks the work</span></li><li><strong>Stop</strong><span>Hard stop before anything unauthorized</span></li></ol></div></section>
-<section class="block" id="demo" aria-labelledby="demo-title"><h2 id="demo-title">Demo</h2><div class="block-body"><p>Five chaptered terminal recordings follow one imagined project. Recordings 1 and 2 are sanitized concept recreations of a proposed planning mode, 3 and 4 recreate reviewed current behavior, and 5 shows captured test results.</p><div class="demo-switcher" data-demo-switcher data-reveal>
-<div class="demo-tabs" role="tablist" aria-label="SoherAgent workflow demos">
-<button class="demo-tab" id="demo-tab-1" role="tab" aria-selected="true" aria-controls="demo-panel-1"><span class="demo-tab-number">01</span><span><strong>Plan idea</strong><span>Proposed /plan concept</span></span></button>
-<button class="demo-tab" id="demo-tab-2" role="tab" aria-selected="false" aria-controls="demo-panel-2" tabindex="-1"><span class="demo-tab-number">02</span><span><strong>Plan delivery</strong><span>Proposed /plan concept</span></span></button>
-<button class="demo-tab" id="demo-tab-3" role="tab" aria-selected="false" aria-controls="demo-panel-3" tabindex="-1"><span class="demo-tab-number">03</span><span><strong>Authorize</strong><span>Current /yolo behavior</span></span></button>
-<button class="demo-tab" id="demo-tab-4" role="tab" aria-selected="false" aria-controls="demo-panel-4" tabindex="-1"><span class="demo-tab-number">04</span><span><strong>Deliver</strong><span>Current /yolo behavior</span></span></button>
-<button class="demo-tab" id="demo-tab-5" role="tab" aria-selected="false" aria-controls="demo-panel-5" tabindex="-1"><span class="demo-tab-number">05</span><span><strong>Verify</strong><span>Actual captured results</span></span></button>
-</div><div class="demo-stage"><section class="demo-panel" id="demo-panel-1" role="tabpanel" aria-labelledby="demo-tab-1" data-workflow-demo>
-  <video controls playsinline preload="metadata" poster="../evidence/pi-agent-harness/terminal-01-describe-poster.png?v=detailed-artifacts-v1" aria-label="Sanitized concept recreation of proposed plan automation developing a Service Contract Intelligence MVP idea"><source src="../evidence/pi-agent-harness/terminal-01-describe.webm?v=detailed-artifacts-v1" type="video/webm">Your browser cannot play this recording.</video>
-  <nav class="demo-filmstrip" aria-label="Plan idea chapters"><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1#scene-01" data-chapter-start="0">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-01-describe-scene-01.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>User: open /plan selector</strong><span>0:00</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1#scene-02" data-chapter-start="7">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-01-describe-scene-02.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Agent: prune session + draft</strong><span>0:07</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1#scene-03" data-chapter-start="14">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-01-describe-scene-03.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Agent: discover ideas</strong><span>0:14</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1#scene-04" data-chapter-start="21">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-01-describe-scene-04.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Agent: explain + clarify</strong><span>0:21</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1#scene-05" data-chapter-start="28">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-01-describe-scene-05.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Agent applies answer</strong><span>0:28</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1#scene-06" data-chapter-start="35">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-01-describe-scene-06.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Agent: explain + ask name</strong><span>0:35</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1#scene-07" data-chapter-start="42">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-01-describe-scene-07.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Agent: explain implementers</strong><span>0:42</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1#scene-08" data-chapter-start="49">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-01-describe-scene-08.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Select Hermes reviewer</strong><span>0:49</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1#scene-09" data-chapter-start="56">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-01-describe-scene-09.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Agent assembles proposal</strong><span>0:56</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1#scene-10" data-chapter-start="63">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-01-describe-scene-10.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Agent explains → user authorizes</strong><span>1:03</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1#scene-11" data-chapter-start="70">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-01-describe-scene-11.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Parent writes + verifies</strong><span>1:10</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1#scene-12" data-chapter-start="77">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-01-describe-scene-12.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Terminal reports result</strong><span>1:17</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1#scene-13" data-chapter-start="84">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-01-describe-scene-13.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Obsidian: detailed idea</strong><span>1:24</span></span>
-</a></nav>
-  <div class="demo-panel-footer"><p>Proposed <code>/plan</code> concept, sanitized: after approval, Scene 13 opens a detailed, scrollable nine-section canonical idea with evidence, risks, decisions, and a continuation checkpoint.</p><span><a href="../evidence/pi-agent-harness/approved-planning-artifacts.html?view=idea&amp;v=detailed-artifacts-v1">Open detailed idea</a> · <a href="../evidence/pi-agent-harness/terminal-01-describe.html?transcript=1&amp;v=detailed-artifacts-v1">Open transcript</a></span></div>
-</section><section class="demo-panel" id="demo-panel-2" role="tabpanel" aria-labelledby="demo-tab-2" data-workflow-demo>
-  <video controls playsinline preload="metadata" poster="../evidence/pi-agent-harness/terminal-02-review-poster.png?v=detailed-artifacts-v1" aria-label="Sanitized concept recreation of proposed plan automation developing the Service Contract Intelligence MVP specification and tickets"><source src="../evidence/pi-agent-harness/terminal-02-review.webm?v=detailed-artifacts-v1" type="video/webm">Your browser cannot play this recording.</video>
-  <nav class="demo-filmstrip" aria-label="Plan delivery chapters"><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-01" data-chapter-start="0">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-01.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Load spec internally</strong><span>0:00</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-02" data-chapter-start="7">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-02.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Discover one idea</strong><span>0:07</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-03" data-chapter-start="14">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-03.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Verify provenance</strong><span>0:14</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-04" data-chapter-start="21">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-04.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Draft MVP spec</strong><span>0:21</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-05" data-chapter-start="28">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-05.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Approve spec</strong><span>0:28</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-06" data-chapter-start="35">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-06.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Save spec checkpoint</strong><span>0:35</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-07" data-chapter-start="42">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-07.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Obsidian: detailed spec</strong><span>0:42</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-08" data-chapter-start="49">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-08.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Load tickets internally</strong><span>0:49</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-09" data-chapter-start="56">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-09.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Discover one spec</strong><span>0:56</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-10" data-chapter-start="63">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-10.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Draft MVP tickets</strong><span>1:03</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-11" data-chapter-start="70">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-11.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Confirm graph + gates</strong><span>1:10</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-12" data-chapter-start="77">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-12.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Approve ticket plan</strong><span>1:17</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-13" data-chapter-start="84">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-13.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Choose final route</strong><span>1:24</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-14" data-chapter-start="91">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-14.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>Write route + links</strong><span>1:31</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1#scene-15" data-chapter-start="98">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-02-review-scene-15.png?v=detailed-artifacts-v1" alt="">
-  <span><strong>/plan completes</strong><span>1:38</span></span>
-</a></nav>
-  <div class="demo-panel-footer"><p>Proposed <code>/plan</code> concept, sanitized: Scene 7 opens a detailed, scrollable fourteen-section specification with architecture, requirements, security, recovery, tests, delivery structure, and traceability.</p><span><a href="../evidence/pi-agent-harness/approved-planning-artifacts.html?view=specification&amp;v=detailed-artifacts-v1">Open detailed specification</a> · <a href="../evidence/pi-agent-harness/terminal-02-review.html?transcript=1&amp;v=detailed-artifacts-v1">Open transcript</a></span></div>
-</section><section class="demo-panel" id="demo-panel-3" role="tabpanel" aria-labelledby="demo-tab-3" data-workflow-demo>
-  <video controls playsinline preload="metadata" poster="../evidence/pi-agent-harness/terminal-03-authorize-poster.png?v=expanded-reasoning-v1" aria-label="Sanitized recreation of current YOLO exact-batch authorization"><source src="../evidence/pi-agent-harness/terminal-03-authorize.webm?v=expanded-reasoning-v1" type="video/webm">Your browser cannot play this recording.</video>
-  <nav class="demo-filmstrip" aria-label="Authorize chapters"><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-01" data-chapter-start="0">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-01.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Type /yolo on</strong><span>0:00</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-02" data-chapter-start="7">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-02.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Choose capabilities</strong><span>0:07</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-03" data-chapter-start="14">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-03.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Start a new batch</strong><span>0:14</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-04" data-chapter-start="21">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-04.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Confirm discovery</strong><span>0:21</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-05" data-chapter-start="28">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-05.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Inject handoff skill</strong><span>0:28</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-06" data-chapter-start="35">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-06.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Discover MVP batch</strong><span>0:35</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-07" data-chapter-start="42">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-07.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Choose exact batch</strong><span>0:42</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-08" data-chapter-start="49">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-08.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Choose implementer</strong><span>0:49</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-09" data-chapter-start="56">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-09.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Override reviewer for V1-S1</strong><span>0:56</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-10" data-chapter-start="63">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-10.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Set blocked policy</strong><span>1:03</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-11" data-chapter-start="70">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-11.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Review envelope</strong><span>1:10</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-12" data-chapter-start="77">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-12.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Authorize exactly</strong><span>1:17</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-13" data-chapter-start="84">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-13.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Write + validate</strong><span>1:24</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1#scene-14" data-chapter-start="91">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-03-authorize-scene-14.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Arm V1-S1</strong><span>1:31</span></span>
-</a></nav>
-  <div class="demo-panel-footer"><p>Reviewed current <code>/yolo</code> behavior: exactly the V1-S1 Contract insight MVP batch is discovered, authorized, and armed.</p><a href="../evidence/pi-agent-harness/terminal-03-authorize.html?transcript=1&amp;v=expanded-reasoning-v1">Open transcript</a></div>
-</section><section class="demo-panel" id="demo-panel-4" role="tabpanel" aria-labelledby="demo-tab-4" data-workflow-demo>
-  <video controls playsinline preload="metadata" poster="../evidence/pi-agent-harness/terminal-04-run-poster.png?v=expanded-reasoning-v1" aria-label="Sanitized recreation of current governed delivery and review"><source src="../evidence/pi-agent-harness/terminal-04-run.webm?v=expanded-reasoning-v1" type="video/webm">Your browser cannot play this recording.</video>
-  <nav class="demo-filmstrip" aria-label="Deliver chapters"><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-01" data-chapter-start="0">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-01.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Accept V1-S1 lease</strong><span>0:00</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-02" data-chapter-start="7">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-02.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Map one target</strong><span>0:07</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-03" data-chapter-start="14">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-03.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Save checkpoint</strong><span>0:14</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-04" data-chapter-start="21">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-04.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Test cited extraction</strong><span>0:21</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-05" data-chapter-start="28">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-05.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Fix source citation</strong><span>0:28</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-06" data-chapter-start="35">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-06.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Parent validation</strong><span>0:35</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-07" data-chapter-start="42">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-07.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Load review skill</strong><span>0:42</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-08" data-chapter-start="49">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-08.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Review grounding</strong><span>0:49</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-09" data-chapter-start="56">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-09.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Changes required</strong><span>0:56</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-10" data-chapter-start="63">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-10.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Add safe fallback</strong><span>1:03</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-11" data-chapter-start="70">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-11.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Re-review passes</strong><span>1:10</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-12" data-chapter-start="77">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-12.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Complete MVP batch</strong><span>1:17</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-13" data-chapter-start="84">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-13.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Archive batch</strong><span>1:24</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1#scene-14" data-chapter-start="91">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-04-run-scene-14.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Stop before adoption kit</strong><span>1:31</span></span>
-</a></nav>
-  <div class="demo-panel-footer"><p>Reviewed current <code>/yolo</code> behavior: cited extraction and grounded review run inside one leased batch; the engineering adoption kit remains unauthorized.</p><a href="../evidence/pi-agent-harness/terminal-04-run.html?transcript=1&amp;v=expanded-reasoning-v1">Open transcript</a></div>
-</section><section class="demo-panel" id="demo-panel-5" role="tabpanel" aria-labelledby="demo-tab-5" data-workflow-demo>
-  <video controls playsinline preload="metadata" poster="../evidence/pi-agent-harness/terminal-05-verify-poster.png?v=expanded-reasoning-v1" aria-label="Actual captured private-core and extension-test results"><source src="../evidence/pi-agent-harness/terminal-05-verify.webm?v=expanded-reasoning-v1" type="video/webm">Your browser cannot play this recording.</video>
-  <nav class="demo-filmstrip" aria-label="Verify chapters"><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-05-verify.html?transcript=1&amp;v=expanded-reasoning-v1#scene-01" data-chapter-start="0">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-05-verify-scene-01.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Run actual cores</strong><span>0:00</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-05-verify.html?transcript=1&amp;v=expanded-reasoning-v1#scene-02" data-chapter-start="8">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-05-verify-scene-02.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>30 assertions pass</strong><span>0:08</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-05-verify.html?transcript=1&amp;v=expanded-reasoning-v1#scene-03" data-chapter-start="16">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-05-verify-scene-03.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Fence stale owner</strong><span>0:16</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-05-verify.html?transcript=1&amp;v=expanded-reasoning-v1#scene-04" data-chapter-start="24">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-05-verify-scene-04.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Block replay</strong><span>0:24</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-05-verify.html?transcript=1&amp;v=expanded-reasoning-v1#scene-05" data-chapter-start="32">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-05-verify-scene-05.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Map one at a time</strong><span>0:32</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-05-verify.html?transcript=1&amp;v=expanded-reasoning-v1#scene-06" data-chapter-start="40">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-05-verify-scene-06.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Bound eligible group</strong><span>0:40</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-05-verify.html?transcript=1&amp;v=expanded-reasoning-v1#scene-07" data-chapter-start="48">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-05-verify-scene-07.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Preserve parent authority</strong><span>0:48</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-05-verify.html?transcript=1&amp;v=expanded-reasoning-v1#scene-08" data-chapter-start="56">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-05-verify-scene-08.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>155 tests pass</strong><span>0:56</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-05-verify.html?transcript=1&amp;v=expanded-reasoning-v1#scene-09" data-chapter-start="64">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-05-verify-scene-09.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>Open evidence</strong><span>1:04</span></span>
-</a><a class="demo-chapter" href="../evidence/pi-agent-harness/terminal-05-verify.html?transcript=1&amp;v=expanded-reasoning-v1#scene-10" data-chapter-start="72">
-  <img loading="lazy" decoding="async" width="240" height="150" src="../evidence/pi-agent-harness/terminal-05-verify-scene-10.png?v=expanded-reasoning-v1" alt="">
-  <span><strong>State proof limits</strong><span>1:12</span></span>
-</a></nav>
-  <div class="demo-panel-footer"><p>Actual captured results: 30 runtime assertions and 155/155 extension tests passed.</p><a href="../evidence/pi-agent-harness/terminal-05-verify.html?transcript=1&amp;v=expanded-reasoning-v1">Open transcript</a></div>
-</section></div></div></div></section>
-<section class="block" id="built" aria-labelledby="built-title"><h2 id="built-title">What I built</h2><div class="block-body"><ul><li>An extension suite of about 8,500 lines: a control plane with capability gates, deterministic phase routing and resumable sessions.</li><li>Cross-process leases, bounded parallel agents and hard stops before commits, deployment, destructive actions or scope changes.</li><li>Obsidian knowledge tools with bounded retrieval, path controls and approved changes only.</li></ul></div></section>
-<section class="block" id="stack" aria-labelledby="stack-title"><h2 id="stack-title">Stack</h2><div class="block-body"><ul class="tags"><li>TypeScript</li><li>Node.js</li><li>Pi Extension SDK</li><li>Obsidian</li><li>Node test runner</li></ul></div></section>
-<section class="block" id="quality" aria-labelledby="quality-title"><h2 id="quality-title">Quality evidence</h2><div class="block-body"><ul class="checklist"><li>155 of 155 extension tests pass (<a href="../evidence/pi-agent-harness/pi-extension-tests.txt">test output</a>).</li><li>30 of 30 runtime assertions pass in a public synthetic runner (<a href="../evidence/pi-agent-harness/runtime-behavior.json">result</a>, <a href="../evidence/pi-agent-harness/runtime-scenario.mjs">runner</a>).</li><li>Evidence captured on 24 July 2026 by importing the private modules into the public runner.</li></ul></div></section>
-<section class="block" id="limits" aria-labelledby="limits-title"><h2 id="limits-title">Current limits</h2><div class="block-body"><ul><li>Recordings 1 and 2 show a proposed planning mode, not implemented behavior.</li><li>The test evidence does not prove a full live conversation or a production deployment.</li><li>The source is private. I can arrange a supervised review.</li></ul></div></section>
+<section class="section panels" aria-label="Details">
+<div class="panel" id="built"><h2>What I built</h2><ul><li>An extension suite of about 8,500 lines: a control plane with capability gates, deterministic phase routing and resumable sessions.</li><li>Cross-process leases, bounded parallel agents and hard stops before commits, deployment, destructive actions or scope changes.</li><li>Obsidian knowledge tools with bounded retrieval, path controls and approved changes only.</li><li>Each worker agent runs in its own visible terminal tab, with a status view beside the parent.</li><li>A continuity note per session, so work resumes after the context is compacted or the terminal restarts.</li></ul></div>
+<div class="panel" id="quality"><h2>Quality evidence</h2><ul class="checklist"><li>155 of 155 extension tests pass (<a href="../evidence/pi-agent-harness/pi-extension-tests.txt">test output</a>).</li><li>30 of 30 runtime assertions pass in a public synthetic runner (<a href="../evidence/pi-agent-harness/runtime-behavior.json">result</a>, <a href="../evidence/pi-agent-harness/runtime-scenario.mjs">runner</a>).</li><li>Evidence captured on 24 July 2026 by importing the private modules into the public runner.</li></ul></div>
+<div class="panel wide" id="limits"><h2>Current limits</h2><ul><li>The planning steps (idea, ask, specification, tickets, reviewer) show a proposed mode. Authorize, deliver, review and stop are implemented.</li><li>The pictures are drawn for this page around a made-up project. The figures on the last slide are the actual captured test results.</li><li>The test evidence does not prove a full live conversation or a production deployment.</li><li>The source is private. I can arrange a supervised review.</li></ul></div>
+</section>
 <nav class="next-links" aria-label="More products">
 <a class="next-link" href="robotops-twin.html"><span>Previous</span>RobotOps Twin</a>
-<a class="next-link next" href="support-agent.html"><span>Next</span>Customer service agent</a>
+<a class="next-link next" href="bounty-scout.html"><span>Next</span>Bounty Scout</a>
 </nav>
 </div>
 </main>
 <footer class="site-footer"><div class="wrap">
 <p><span class="brand-small">Rami Halabi</span> · Software developer, Stockholm</p>
-<nav class="footer-nav" aria-label="Footer"><a href="../index.html">All products</a><a href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a><a href="https://github.com/raal1600">GitHub</a></nav>
+<nav class="footer-nav" aria-label="Footer"><a href="../index.html">Products</a><a href="../stack.html">Stack</a><a href="https://github.com/raal1600">GitHub</a><a href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a></nav>
 <p class="footer-note">Static site, no tracking.</p>
 </div></footer>
 </body>

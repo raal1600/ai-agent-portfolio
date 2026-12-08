@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.dataset.theme=t}catch(e){}})();</script>
+<title>Lens · Rami Halabi</title>
+<meta name="description" content="Analyse an option before buying it: a browser agent captures the chain, and a dashboard turns it and your own inputs into tables and simulations.">
+<link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<p class="brand-line"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">RH</span>Rami Halabi</a><span class="brand-role">Software developer · Stockholm</span></p>
+<nav class="site-nav" aria-label="Main">
+<a href="../index.html">Products</a>
+<a href="../stack.html">Stack</a>
+<a class="nav-gh" href="https://github.com/raal1600">GitHub</a>
+<a class="nav-cta" href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a>
+<button class="theme-toggle" type="button" data-theme-toggle><svg class="icon-sun" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="icon-moon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span data-theme-label>Light mode</span></button>
+</nav>
+</div></header>
+<main id="content">
+<div class="wrap">
+<section class="hero product-hero" aria-labelledby="title">
+<p class="eyebrow"><a href="../index.html#data">Data and analysis</a></p>
+<h1 id="title">Lens</h1>
+<p class="lead">Analyse an option before buying it: a browser agent captures the chain, and a dashboard turns it and your own inputs into tables and simulations.</p>
+</section>
+<section id="how" aria-label="How it works"><div class="slides" data-slides><ol class="slide-tabs" aria-label="Steps"><li><a href="#slide-1" aria-current="true"><span class="num">01</span><span class="tab-title">Capture</span></a></li><li><a href="#slide-2"><span class="num">02</span><span class="tab-title">Scenario</span></a></li><li><a href="#slide-3"><span class="num">03</span><span class="tab-title">What can I afford?</span></a></li><li><a href="#slide-4"><span class="num">04</span><span class="tab-title">What if I’m right?</span></a></li><li><a href="#slide-5"><span class="num">05</span><span class="tab-title">What if I’m wrong?</span></a></li></ol><div class="slide-track" tabindex="0" role="group" aria-label="How Lens works, step by step"><figure class="slide" id="slide-1"><img src="../assets/products/slides/lens-1.webp" alt="Capture: An agent reads the option chain." width="2000" height="1250" decoding="async"><figcaption><span class="num">01</span><strong>Capture</strong><span class="cap">An agent reads the option chain</span></figcaption></figure><figure class="slide" id="slide-2"><img src="../assets/products/slides/lens-2.webp" alt="Scenario: Your budget and the prices you expect." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">02</span><strong>Scenario</strong><span class="cap">Your budget and the prices you expect</span></figcaption></figure><figure class="slide" id="slide-3"><img src="../assets/products/slides/lens-3.webp" alt="What can I afford?: What the budget buys in each expiry." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">03</span><strong>What can I afford?</strong><span class="cap">What the budget buys in each expiry</span></figcaption></figure><figure class="slide" id="slide-4"><img src="../assets/products/slides/lens-4.webp" alt="What if I’m right?: Worth at every price and date." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">04</span><strong>What if I’m right?</strong><span class="cap">Worth at every price and date</span></figcaption></figure><figure class="slide" id="slide-5"><img src="../assets/products/slides/lens-5.webp" alt="What if I’m wrong?: What you can lose, in plain words." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">05</span><strong>What if I’m wrong?</strong><span class="cap">What you can lose, in plain words</span></figcaption></figure></div></div></section>
+<section class="section about" id="problem" aria-labelledby="problem-title">
+<div><div class="section-head"><h2 id="problem-title">Problem and idea</h2></div><div class="prose"><p>Judging an option means comparing dozens of contracts across strikes and expiries, and the numbers a broker shows do not say what must happen for a purchase to pay off.</p><p>The idea: capture the option chain once, then answer one question at a time from the owner’s own inputs, with every figure explained in plain words. Lens analyses. It never places orders and never recommends what to buy.</p></div></div>
+<dl class="facts">
+<div><dt>When</dt><dd class="date">Nov 2026</dd></div>
+<div><dt>Status</dt><dd>Private tool, live for its owner</dd></div>
+<div><dt>Source</dt><dd>Private source</dd></div>
+<div id="stack"><dt>Stack</dt><dd><ul class="tags"><li>TypeScript</li><li>React</li><li>Vite</li><li>Observable Plot</li><li>PostgreSQL (Supabase)</li><li>Supabase Edge Functions</li><li>Cloudflare Workers</li><li>Vitest</li></ul></dd></div>
+</dl>
+</section>
+<section class="section panels" aria-label="Details">
+<div class="panel" id="built"><h2>What I built</h2><ul><li>A pricing and analysis engine in pure TypeScript that runs in the browser, with one function per analysis.</li><li>A capture step where a browser agent reads the option chain from the broker’s page and sends it to the backend.</li><li>A Supabase backend that stores captures, scenarios and settings, and fetches price history and currency rates.</li><li>The dashboard, deployed as a Cloudflare Worker with static assets.</li></ul></div>
+<div class="panel" id="quality"><h2>Quality evidence</h2><ul class="checklist"><li>A recorded capture and reference results that the engine must reproduce in its tests.</li><li>Each analysis is documented with the question it answers and how it is computed.</li></ul></div>
+<div class="panel wide" id="limits"><h2>Current limits</h2><ul><li>Built for one owner and one broker’s page.</li><li>It covers buying call options. It gives no investment advice and places no orders.</li></ul></div>
+</section>
+<nav class="next-links" aria-label="More products">
+<a class="next-link" href="survey-map.html"><span>Previous</span>Bilingual survey map</a>
+<a class="next-link next" href="ecommerce-back-office.html"><span>Next</span>E-commerce back office</a>
+</nav>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><span class="brand-small">Rami Halabi</span> · Software developer, Stockholm</p>
+<nav class="footer-nav" aria-label="Footer"><a href="../index.html">Products</a><a href="../stack.html">Stack</a><a href="https://github.com/raal1600">GitHub</a><a href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a></nav>
+<p class="footer-note">Static site, no tracking.</p>
+</div></footer>
+</body>
+</html>

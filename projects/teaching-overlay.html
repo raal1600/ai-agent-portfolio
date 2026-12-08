@@ -6,50 +6,44 @@
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.dataset.theme=t}catch(e){}})();</script>
 <title>Blender Teaching Overlay · Rami Halabi</title>
 <meta name="description" content="A Windows MCP server that lets an AI tutor point at Blender’s interface while the learner makes every click.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap">
+<link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script src="../assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
 <header class="site-header"><div class="wrap">
-<p class="brand-line"><a class="brand" href="../index.html">Rami Halabi</a><span class="brand-role">Software developer · Stockholm</span></p>
+<p class="brand-line"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">RH</span>Rami Halabi</a><span class="brand-role">Software developer · Stockholm</span></p>
 <nav class="site-nav" aria-label="Main">
 <a href="../index.html">Products</a>
-<a href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a>
-<a href="https://github.com/raal1600">GitHub</a>
+<a href="../stack.html">Stack</a>
+<a class="nav-gh" href="https://github.com/raal1600">GitHub</a>
+<a class="nav-cta" href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a>
 <button class="theme-toggle" type="button" data-theme-toggle><svg class="icon-sun" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="icon-moon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span data-theme-label>Light mode</span></button>
 </nav>
 </div></header>
 <main id="content">
 <div class="wrap">
-<section class="product-hero" aria-labelledby="title">
-<div class="hero-text">
-<p class="eyebrow"><a href="../index.html#creative">3D and creative tooling</a></p>
+<section class="hero product-hero" aria-labelledby="title">
+<p class="eyebrow"><a href="../index.html#creative">Design and 3D tooling</a></p>
 <h1 id="title">Blender Teaching Overlay</h1>
 <p class="lead">A Windows MCP server that lets an AI tutor point at Blender’s interface while the learner makes every click.</p>
-<p class="hero-actions"><a class="button" href="#demo">See the demo</a></p>
-</div>
-
+</section>
+<section id="how" aria-label="How it works"><div class="slides" data-slides><ol class="slide-tabs" aria-label="Steps"><li><a href="#slide-1" aria-current="true"><span class="num">01</span><span class="tab-title">Find Blender</span></a></li><li><a href="#slide-2"><span class="num">02</span><span class="tab-title">Capture</span></a></li><li><a href="#slide-3"><span class="num">03</span><span class="tab-title">Decide</span></a></li><li><a href="#slide-4"><span class="num">04</span><span class="tab-title">Point</span></a></li><li><a href="#slide-5"><span class="num">05</span><span class="tab-title">Learner clicks</span></a></li></ol><div class="slide-track" tabindex="0" role="group" aria-label="How Blender Teaching Overlay works, step by step"><figure class="slide" id="slide-1"><img src="../assets/products/slides/teaching-overlay-1.webp" alt="Find Blender: Discover and bind one window." width="2000" height="1250" decoding="async"><figcaption><span class="num">01</span><strong>Find Blender</strong><span class="cap">Discover and bind one window</span></figcaption></figure><figure class="slide" id="slide-2"><img src="../assets/products/slides/teaching-overlay-2.webp" alt="Capture: A fresh image of the interface." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">02</span><strong>Capture</strong><span class="cap">A fresh image of the interface</span></figcaption></figure><figure class="slide" id="slide-3"><img src="../assets/products/slides/teaching-overlay-3.webp" alt="Decide: The agent picks the control." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">03</span><strong>Decide</strong><span class="cap">The agent picks the control</span></figcaption></figure><figure class="slide" id="slide-4"><img src="../assets/products/slides/teaching-overlay-4.webp" alt="Point: Click-through pointer, outline and label." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">04</span><strong>Point</strong><span class="cap">Click-through pointer, outline and label</span></figcaption></figure><figure class="slide" id="slide-5"><img src="../assets/products/slides/teaching-overlay-5.webp" alt="Learner clicks: Optionally verified through Blender MCP." width="2000" height="1250" loading="lazy" decoding="async"><figcaption><span class="num">05</span><strong>Learner clicks</strong><span class="cap">Optionally verified through Blender MCP</span></figcaption></figure></div></div></section>
+<section class="section about" id="problem" aria-labelledby="problem-title">
+<div><div class="section-head"><h2 id="problem-title">Problem and idea</h2></div><div class="prose"><p>Following a Blender tutorial means hunting for small controls. Letting an agent take over the mouse would be quicker, but it takes away the learning and puts the user’s work at risk.</p><p>The idea: the agent can see Blender and point, but it cannot click, type or change the scene. The learner does every step.</p></div></div>
 <dl class="facts">
 <div><dt>When</dt><dd class="date">Sep 2026</dd></div>
 <div><dt>Status</dt><dd>Early source release for Windows</dd></div>
 <div><dt>Source</dt><dd><a href="https://github.com/raal1600/blender-teaching-overlay-mcp">Public source</a></dd></div>
-<div><dt>Stack</dt><dd><ul class="tags"><li>C#</li><li>.NET 10</li><li>MCP</li><li>Windows</li></ul></dd></div>
+<div id="stack"><dt>Stack</dt><dd><ul class="tags"><li>C#</li><li>.NET 10</li><li>Windows Graphics Capture</li><li>Direct3D 11</li><li>MCP (stdio)</li><li>PowerShell</li><li>GitHub Actions</li></ul></dd></div>
 </dl>
 </section>
-</div>
-<nav class="page-index" aria-label="On this page"><div class="wrap"><ol><li><a href="#problem">Problem</a></li><li><a href="#how">How it works</a></li><li><a href="#demo">Demo</a></li><li><a href="#built">What I built</a></li><li><a href="#stack">Stack</a></li><li><a href="#quality">Evidence</a></li><li><a href="#limits">Limits</a></li></ol></div></nav>
-<div class="wrap">
-<section class="block" id="problem" aria-labelledby="problem-title"><h2 id="problem-title">Problem and idea</h2><div class="block-body"><p>Following a Blender tutorial means hunting for small controls. Letting an agent take over the mouse would be quicker, but it takes away the learning and puts the user’s work at risk.</p><p>The idea: the agent can see Blender and point, but it cannot click, type or change the scene. The learner does every step.</p></div></section>
-<section class="block" id="how" aria-labelledby="how-title"><h2 id="how-title">How it works</h2><div class="block-body"><ol class="flow" aria-label="Diagram: how Blender Teaching Overlay works"><li><strong>Find Blender</strong><span>Discover and bind one window</span></li><li><strong>Capture</strong><span>A fresh image of the interface</span></li><li><strong>Decide</strong><span>The agent picks the control</span></li><li><strong>Point</strong><span>Click-through pointer, outline and label</span></li><li><strong>Learner clicks</strong><span>Optionally verified through Blender MCP</span></li></ol></div></section>
-<section class="block" id="demo" aria-labelledby="demo-title"><h2 id="demo-title">Demo</h2><div class="block-body"><p>The server exposes six tools to the agent:</p><ol class="walkthrough"><li><strong><code>status</code></strong><span>Finds eligible Blender windows and reports readiness, without taking a screenshot.</span></li><li><strong><code>bind_blender</code></strong><span>Binds one window by an opaque ID the server issued.</span></li><li><strong><code>capture_blender</code></strong><span>Returns a fresh image of that window with coordinate data.</span></li><li><strong><code>zoom_blender</code></strong><span>Crops and enlarges part of an existing image for the agent.</span></li><li><strong><code>show_guidance</code></strong><span>Draws one pointer, outline and short label over the control.</span></li><li><strong><code>clear_guidance</code></strong><span>Removes the guidance and cancels any delayed drawing.</span></li></ol><p class="note">There is no public recording yet; screenshots from the test machine are kept private.</p></div></section>
-<section class="block" id="built" aria-labelledby="built-title"><h2 id="built-title">What I built</h2><div class="block-body"><ul><li>The MCP server in C# on .NET 10, with strict tool schemas over local stdio.</li><li>Window capture through Windows Graphics Capture and Direct3D 11, with correct coordinates at 100 to 200 % display scaling and on monitors with negative positions.</li><li>A click-through overlay that never takes focus, so the learner keeps full control.</li><li>PowerShell build and test scripts that use a pinned SDK and committed lockfiles.</li></ul></div></section>
-<section class="block" id="stack" aria-labelledby="stack-title"><h2 id="stack-title">Stack</h2><div class="block-body"><ul class="tags"><li>C#</li><li>.NET 10</li><li>Windows Graphics Capture</li><li>Direct3D 11</li><li>MCP (stdio)</li><li>PowerShell</li><li>GitHub Actions</li></ul></div></section>
-<section class="block" id="quality" aria-labelledby="quality-title"><h2 id="quality-title">Quality evidence</h2><div class="block-body"><ul class="checklist"><li>Automated tests for coordinates and rounding, window identity, snapshot expiry and race conditions, and the MCP protocol.</li><li>12 test groups passed, including a real guided lesson, on the original test machine.</li><li>Windows CI builds and tests every change.</li></ul></div></section>
-<section class="block" id="limits" aria-labelledby="limits-title"><h2 id="limits-title">Current limits</h2><div class="block-body"><ul><li>Validated on one Windows 11, Blender 5.2.1, 150 % scaling setup so far.</li><li>No installer yet; it is built from source.</li><li>HDR displays, separate Blender dialog windows and ARM64 are not supported.</li></ul></div></section>
+<section class="section panels" aria-label="Details">
+<div class="panel" id="built"><h2>What I built</h2><ul><li>The MCP server in C# on .NET 10, with strict tool schemas over local stdio.</li><li>Window capture through Windows Graphics Capture and Direct3D 11, with correct coordinates at 100 to 200 % display scaling and on monitors with negative positions.</li><li>A click-through overlay that never takes focus, so the learner keeps full control.</li><li>PowerShell build and test scripts that use a pinned SDK and committed lockfiles.</li></ul></div>
+<div class="panel" id="quality"><h2>Quality evidence</h2><ul class="checklist"><li>Automated tests for coordinates and rounding, window identity, snapshot expiry and race conditions, and the MCP protocol.</li><li>12 test groups passed, including a real guided lesson, on the original test machine.</li><li>Windows CI builds and tests every change.</li></ul></div>
+<div class="panel wide" id="limits"><h2>Current limits</h2><ul><li>Validated on one Windows 11, Blender 5.2.1, 150 % scaling setup so far.</li><li>No installer yet; it is built from source.</li><li>HDR displays, separate Blender dialog windows and ARM64 are not supported.</li></ul></div>
+</section>
 <nav class="next-links" aria-label="More products">
 <a class="next-link" href="blender-asset-director.html"><span>Previous</span>Blender Asset Director</a>
 <a class="next-link next" href="private-ai-datacenter.html"><span>Next</span>Private AI Datacenter</a>
@@ -58,7 +52,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <p><span class="brand-small">Rami Halabi</span> · Software developer, Stockholm</p>
-<nav class="footer-nav" aria-label="Footer"><a href="../index.html">All products</a><a href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a><a href="https://github.com/raal1600">GitHub</a></nav>
+<nav class="footer-nav" aria-label="Footer"><a href="../index.html">Products</a><a href="../stack.html">Stack</a><a href="https://github.com/raal1600">GitHub</a><a href="https://www.linkedin.com/in/rami-halabi-2a5573195/">LinkedIn</a></nav>
 <p class="footer-note">Static site, no tracking.</p>
 </div></footer>
 </body>
