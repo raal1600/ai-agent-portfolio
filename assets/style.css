@@ -282,3 +282,25 @@ p, li { text-wrap: pretty; }
 .theme-toggle .icon-moon { display: none; }
 [data-theme="light"] .theme-toggle .icon-sun { display: none; }
 [data-theme="light"] .theme-toggle .icon-moon { display: block; }
+
+/* Stack page: one row per tool with what it does and where it is used. */
+.stack-intro { grid-template-columns: minmax(0, 1fr); }
+.stack-rows { list-style: none; padding: 0 !important; margin: 0; display: grid; border-top: 1px solid var(--rule); max-width: none !important; }
+.stack-rows > li { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) minmax(0, 15rem); gap: 4px 24px; padding: 12px 0; border-bottom: 1px solid var(--rule); margin: 0 !important; }
+.stack-rows p { margin: 0; }
+.stack-tool { font-weight: 600; color: var(--ink); }
+.stack-how { color: var(--ink-soft); }
+.stack-where { font-size: .92rem; color: var(--ink-muted); }
+.stack-status { font-family: var(--font-mono); font-size: .76rem; color: var(--ink-muted); }
+.stack-status.preferred { color: var(--accent-ink); background: var(--accent-wash); border-radius: 3px; padding: 1px 6px; white-space: nowrap; }
+@media (max-width: 960px) {
+  .stack-rows > li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+}
+.project-rows > li { grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); align-items: start; }
+.project-rows > li > .tags { grid-column: 2; }
+.project-row { scroll-margin-top: calc(var(--index-bar) + 16px); }
+@media (max-width: 960px) {
+  .project-rows > li > .tags { grid-column: 1; }
+}
+.project-rows .tags { padding: 0 !important; margin-top: 4px; }
+.project-rows .tags li { margin: 0 !important; }

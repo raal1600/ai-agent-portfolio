@@ -328,7 +328,8 @@ def head(title, description, depth, extra=''):
 <header class="site-header"><div class="wrap">
 <p class="brand-line"><a class="brand" href="{up}index.html">Rami Halabi</a><span class="brand-role">Software developer · Stockholm</span></p>
 <nav class="site-nav" aria-label="Main">
-<a href="{up}index.html"{' aria-current="page"' if depth == 0 else ''}>Products</a>
+<a href="{up}index.html"{' aria-current="page"' if depth == 0 and title.startswith('Rami Halabi') else ''}>Products</a>
+<a href="{up}stack.html"{' aria-current="page"' if title.startswith('Stack') else ''}>Stack</a>
 <a href="{LINKEDIN}">LinkedIn</a>
 <a href="{GITHUB}">GitHub</a>
 {THEME_TOGGLE}
@@ -341,7 +342,7 @@ def foot(depth):
     up = '../' * depth
     return f'''<footer class="site-footer"><div class="wrap">
 <p><span class="brand-small">Rami Halabi</span> · Software developer, Stockholm</p>
-<nav class="footer-nav" aria-label="Footer"><a href="{up}index.html">All products</a><a href="{LINKEDIN}">LinkedIn</a><a href="{GITHUB}">GitHub</a></nav>
+<nav class="footer-nav" aria-label="Footer"><a href="{up}index.html">All products</a><a href="{up}stack.html">Stack</a><a href="{LINKEDIN}">LinkedIn</a><a href="{GITHUB}">GitHub</a></nav>
 <p class="footer-note">Static site, no tracking.</p>
 </div></footer>
 </body>
@@ -444,8 +445,195 @@ def index_page():
     return head('Rami Halabi · Products', 'Products designed and built by Rami Halabi: data and GIS tools, business systems, simulation, AI agent tooling, 3D tooling and architecture.', 0) + body + foot(0)
 
 
+# The stack page. Each tool is used in a product with its own page (linked), used in a project without a product page
+# yet (named), or preferred for new work. Only tools backed by source code, test output or repository history count as used.
+CLAUDE_MODS = 'https://github.com/raal1600/claude-mods'
+PROJECTS = [
+    ('lens', 'Lens', 'Options analysis: a browser agent captures an option chain, and a dashboard turns it and the owner\'s inputs into tables and simulations. It analyses and never places orders.',
+     ['TypeScript', 'React', 'Vite', 'Observable Plot', 'Supabase Edge Functions', 'PostgreSQL', 'Cloudflare', 'Vitest']),
+    ('bounty', 'Bounty Scout', 'Finds short remote coding work, checks each job against five rules with scheduled agents, and shows the result on a private dashboard.',
+     ['Node.js', 'Supabase', 'Cloudflare Workers', 'Playwright', 'Claude Code scheduled agents']),
+    ('cvapp', 'CV builder', 'Reads a job ad and my projects, matches the skills the role asks for against what my code shows, and renders a tailored CV as a PDF.',
+     ['Next.js', 'TypeScript', 'Drizzle ORM', 'PostgreSQL (Neon, PGlite)', 'Vercel AI SDK', 'Auth.js', 'Headless Chromium', 'Vitest', 'Playwright']),
+    ('coach', 'Coaching portal', 'An MVP for providers of an employment programme: decisions become a plan, the plan becomes a schedule, each session gets an outcome, and a watch flags deviations early.',
+     ['Next.js', 'React', 'Prisma', 'PostgreSQL (Supabase)', 'Cloudflare Workers', 'Vite', 'Vitest']),
+    ('website', 'Company website', 'A bilingual Swedish and English company site with a task form that takes payment.',
+     ['Astro', 'TypeScript', 'Stripe', 'Cloudflare Workers', 'GitHub Actions']),
+    ('pi', 'pi agent harness', 'Extensions, reliability work and maintained patches for the pi coding agent, which SoherAgent is built on.',
+     ['TypeScript', 'pi agent SDK', 'TypeBox', 'SQLite', 'esbuild']),
+    ('hermes', 'Hermes Agent setup', 'A self-hosted Hermes Agent on a Linux server: systemd services, a patch series layered on each update, a private skill library, and tested backup and restore.',
+     ['Hermes Agent', 'Linux', 'systemd', 'Shell', 'Git']),
+    ('claude', 'Claude Code skills and mods', 'Skills that encode how I build, scope and split work across agents, and mods that change Claude Code\'s own interface.',
+     ['Claude Code', 'Skills', 'Plugins', 'TypeScript']),
+]
+PROJECT_NAME = {k: n for k, n, _, _ in PROJECTS}
+
+STACK_FLOW = [
+    ('Interface', 'React with Next.js, Vite or Astro, typed forms and charts.'),
+    ('API and auth', 'FastAPI or Next.js routes, Auth.js or Supabase Auth, validated input.'),
+    ('Data', 'PostgreSQL with migrations, row-level security and SQL tests.'),
+    ('Background work', 'Queues, cron jobs and AI workers that claim work and wait for approval.'),
+    ('Delivery', 'GitHub Actions gates every release; Cloudflare, Vercel or Supabase run it.'),
+    ('Agents', 'Claude Code, Codex, pi and Hermes, with skills, approval gates and evidence.'),
+]
+
+STACK = [
+    ('languages', 'Languages',
+     'I write most products in Python, TypeScript and SQL, and pick the language by where the work runs: data and services in Python, '
+     'web apps and agent tooling in TypeScript, and business rules in the database itself.',
+     [('Python', 'Data pipelines, API services, simulators and Blender automation.', ['survey-map', 'robotops-twin', 'blender-asset-director']),
+      ('TypeScript', 'Web apps, edge functions and agent tooling, with strict types end to end.', ['soherdocs', 'rigforge', 'pi-agent-harness', 'lens', 'cvapp', 'coach']),
+      ('JavaScript and Node.js', 'Static sites without a build step, Cloudflare Workers and command-line tools.', ['survey-map', 'ecommerce-back-office', 'support-agent', 'bounty']),
+      ('SQL and PL/pgSQL', 'Domain rules, validation and jobs inside PostgreSQL, covered by SQL tests.', ['ecommerce-back-office', 'lens']),
+      ('C# and .NET', 'A Windows MCP server that captures the screen and draws an overlay.', ['teaching-overlay']),
+      ('Shell and PowerShell', 'Install, backup and restore scripts, and Windows build tooling.', ['teaching-overlay', 'hermes'])]),
+    ('frontend', 'Frontend',
+     'React is my default. I use Next.js when an app needs server rendering, sign-in and API routes in one place, React with Vite '
+     'when a client-side app is enough, and Astro for content sites. None of them is a requirement.',
+     [('React', 'Component UIs for multi-user apps and dashboards.', ['soherdocs', 'rigforge', 'lens', 'coach', 'cvapp']),
+      ('Next.js', 'Full-stack apps with authentication and server rendering, on Vercel or Cloudflare Workers.', ['soherdocs', 'rigforge', 'cvapp', 'coach']),
+      ('Vite', 'Client-side React apps and fast builds.', ['lens', 'coach']),
+      ('Astro', 'Static, bilingual content sites with almost no JavaScript.', ['website']),
+      ('Tailwind CSS', 'Styling with a shared set of design tokens.', ['rigforge']),
+      ('Zod and Zustand', 'Validating form and API input, and small shared client state.', ['rigforge', 'cvapp']),
+      ('Tiptap, Recharts, Observable Plot', 'Rich-text editing, charts and data plots.', ['rigforge', 'lens']),
+      ('next-intl and PWA', 'Translated interfaces and installable web apps.', ['rigforge']),
+      ('Leaflet and GeoJSON', 'Interactive maps of aggregated data.', ['survey-map']),
+      ('React Router, shadcn/ui, TanStack Query, React Hook Form', 'Routing, accessible components, server-state caching and forms in new React apps.', None)]),
+    ('backend', 'Backend and APIs',
+     'I keep services small and typed: input is validated at the edge, and the contract between client and server is written down '
+     'before the code. For new APIs I start from an OpenAPI contract and generate clients from it.',
+     [('FastAPI and Pydantic', 'Typed HTTP and WebSocket services with validated models.', ['robotops-twin']),
+      ('Next.js route handlers and server actions', 'API routes next to the interface that uses them.', ['soherdocs', 'rigforge', 'cvapp', 'coach']),
+      ('Cloudflare Workers and Supabase Edge Functions', 'Small services at the edge: ingest, scheduled fetches and webhooks.', ['ecommerce-back-office', 'lens', 'bounty']),
+      ('Auth.js and Supabase Auth', 'Sign-in, sessions and argon2 or bcrypt password hashing.', ['rigforge', 'cvapp', 'ecommerce-back-office']),
+      ('JSON Schema (AJV, TypeBox)', 'Validating captured data and agent tool input against a schema.', ['lens', 'pi']),
+      ('Stripe, Resend, S3 and Vercel Blob', 'Payments, transactional email and file storage with presigned uploads.', ['website', 'cvapp', 'rigforge']),
+      ('OPC UA (asyncua)', 'Talking to industrial equipment the way a real robot cell would.', ['robotops-twin']),
+      ('Django, NestJS, Express', 'Django for admin-heavy Python apps, NestJS or Express for TypeScript services.', None),
+      ('OpenAPI, Swagger UI, OpenAPI Generator', 'OpenAPI as the API contract, Swagger UI as its interactive documentation, and OpenAPI Generator to produce typed clients.', None)]),
+    ('data', 'Databases and data access',
+     'PostgreSQL is my database. I use an ORM or direct SQL depending on the project, version every schema change as a migration, '
+     'and put access rules in the database with row-level security instead of trusting each client.',
+     [('PostgreSQL', 'The system of record, with constraints and tests close to the data.', ['ecommerce-back-office', 'soherdocs', 'rigforge', 'robotops-twin', 'lens', 'coach', 'cvapp']),
+      ('Supabase', 'Hosted PostgreSQL with Auth, row-level security, pg_cron and Edge Functions.', ['ecommerce-back-office', 'lens', 'bounty', 'coach']),
+      ('Neon, PGlite and embedded PostgreSQL', 'Serverless PostgreSQL in production and real PostgreSQL in tests, without mocks.', ['cvapp']),
+      ('Drizzle ORM', 'Typed queries and migrations in TypeScript apps.', ['soherdocs', 'cvapp']),
+      ('Prisma', 'Schema, queries and migrations in Next.js apps.', ['rigforge', 'coach']),
+      ('psycopg and postgres.js', 'Direct SQL from Python services and Cloudflare Workers.', ['robotops-twin', 'ecommerce-back-office']),
+      ('SQLite', 'Local state for agent tooling.', ['pi']),
+      ('SQLAlchemy, Alembic, asyncpg, Django ORM', 'ORM and migrations for Python services, or asyncpg where raw speed matters.', None)]),
+    ('messaging', 'Messaging and background work',
+     'Work that does not need to happen inside a request goes to a queue or a scheduled job, so a slow step never blocks a user. '
+     'RabbitMQ is my message broker; for simpler systems the queue lives in PostgreSQL.',
+     [('RabbitMQ', 'Events between a workflow engine and the simulated equipment.', ['robotops-twin']),
+      ('Work queues in PostgreSQL and pg_cron', 'An adaptive work queue and scheduled maintenance jobs inside the database.', ['ecommerce-back-office']),
+      ('Scheduled jobs and AI workers', 'Cron-triggered Workers and scheduled agents that claim work, record every run and stop for approval.', ['ecommerce-back-office', 'bounty', 'lens']),
+      ('Celery, aio-pika, amqplib', 'Celery with RabbitMQ as broker in Python, aio-pika for async Python, amqplib from Node.js.', None),
+      ('Redis and BullMQ', 'Caching and fast lookups, and BullMQ job queues, which run on Redis rather than RabbitMQ.', None)]),
+    ('mobile', 'Mobile',
+     'For mobile apps I would use the same React and TypeScript skills, with local storage for offline use and end-to-end tests on real devices.',
+     [('React Native, Expo, NativeWind', 'Cross-platform apps with the same component and styling approach as the web.', None),
+      ('SQLite, Zustand, TanStack Query', 'Offline data on the device, client state and server-state caching.', None),
+      ('Maestro, Appium', 'End-to-end tests of mobile flows.', None)]),
+    ('testing', 'Testing and quality',
+     'A release goes out only when its checks pass: unit and end-to-end tests, accessibility checks and static analysis run in CI, '
+     'and published sites are checked again after they go live.',
+     [('Playwright', 'End-to-end tests, recorded demos and browser automation.', ['survey-map', 'soherdocs', 'robotops-twin', 'support-agent', 'cvapp', 'bounty']),
+      ('axe-core and visual regression', 'WCAG 2.2 A/AA checks and pixel comparison of rendered pages.', ['survey-map', 'cvapp']),
+      ('Vitest and Testing Library', 'Unit and integration tests for TypeScript code, with Testing Library for components.', ['soherdocs', 'lens', 'coach', 'cvapp']),
+      ('Node test runner', 'Tests for agent extensions without extra dependencies.', ['pi-agent-harness']),
+      ('pytest, ruff, mypy, bandit, pip-audit', 'Python tests, linting, type checks and security scans in CI.', ['robotops-twin']),
+      ('SQL tests', 'Thousands of lines of tests for database functions and policies.', ['ecommerce-back-office']),
+      ('HTTPX, Jest, Supertest', 'API tests for Python and Node.js services.', None)]),
+    ('cloud', 'Cloud, hosting and delivery',
+     'Every product deploys from GitHub Actions or a scripted deploy, and a failed check stops the release. I prefer managed platforms '
+     'for small teams and infrastructure as code once there is more than one environment.',
+     [('GitHub Actions', 'CI, gated releases and deploys.', ['survey-map', 'ecommerce-back-office', 'blender-asset-director', 'teaching-overlay', 'lens', 'website']),
+      ('Cloudflare Workers, Pages, Hyperdrive and Browser Rendering', 'Edge jobs, static hosting, pooled database connections and headless browsers.', ['ecommerce-back-office', 'lens', 'coach', 'website', 'bounty']),
+      ('Vercel', 'Next.js hosting with Blob storage, KV and analytics.', ['rigforge', 'cvapp']),
+      ('Supabase', 'Managed PostgreSQL, Auth and Edge Functions.', ['ecommerce-back-office', 'lens', 'coach']),
+      ('GitHub Pages', 'Static sites and documentation, including this one.', ['blender-asset-director', 'private-ai-datacenter']),
+      ('Linux servers and systemd', 'A self-hosted agent with services, timers, backups and restore drills.', ['hermes']),
+      ('uv and npm workspaces', 'Python environments, lockfiles and multi-package TypeScript repositories.', ['robotops-twin', 'lens']),
+      ('Docker, Kubernetes, Terraform', 'Containers for services, and Kubernetes with Terraform when a system outgrows one host.', None)]),
+    ('operations', 'Monitoring and security',
+     'Security starts with least privilege: row-level security in the database, approval before an agent acts, scanned dependencies. '
+     'For running services I add tracing and error reports from the start.',
+     [('Row-level security', 'Access rules enforced by PostgreSQL for every request.', ['ecommerce-back-office', 'lens']),
+      ('Security scans', 'bandit and pip-audit for Python dependencies and code in CI.', ['robotops-twin']),
+      ('Approval gates and audit trails', 'Agents propose, a person approves, and every step leaves evidence.', ['pi-agent-harness']),
+      ('Sentry, OpenTelemetry, Prometheus, Grafana', 'Error reports, traces and metrics for services in production.', None),
+      ('Pino, structlog', 'Structured logs from Node.js and Python.', None),
+      ('OAuth 2.0, OpenID Connect, OWASP practices', 'Standard sign-in and authorisation, and the OWASP checklist for web apps.', None)]),
+    ('ai', 'AI and agent engineering',
+     'I work with coding agents every day and build the tooling around them: skills that encode how to work, harnesses with capability '
+     'gates and approval stops, scheduled agents that do real work, and self-hosted agents I keep running and updated.',
+     [('Claude Code', 'Daily coding agent; my own skills and mods, and scheduled agents that run workers and scouting jobs.', ['claude', 'ecommerce-back-office', 'bounty']),
+      ('OpenAI Codex', 'Coding agent driven by repository instructions (AGENTS.md) and Codex skills.', ['blender-asset-director', 'cvapp']),
+      ('pi coding agent', 'Extensions with capability gates, resumable sessions and approval stops, plus maintained patches.', ['pi-agent-harness', 'pi']),
+      ('Hermes Agent', 'Self-hosted on a Linux server, with an overlay patch series, a private skill library and tested backups.', ['hermes']),
+      ('MCP servers', 'Tools that give agents safe, narrow access to Blender and the Windows screen.', ['teaching-overlay', 'blender-asset-director']),
+      ('Browser agents', 'Agents that read pages in a real browser to capture data or check listings.', ['lens', 'bounty']),
+      ('Vercel AI SDK and AI Gateway', 'LLM calls inside an app, with the model chosen behind one gateway.', ['cvapp']),
+      ('PyTorch, TensorFlow, NumPy, Pandas, Polars', 'Models and data processing in Python.', None),
+      ('TensorFlow.js, Transformers.js', 'Running models in the browser or in Node.js.', None)]),
+]
+
+
+def stack_page():
+    names = {p['slug']: p['name'] for p in PRODUCTS}
+    def ref(k):
+        if k in names:
+            return f'<a href="projects/{k}.html">{e(names[k])}</a>'
+        if k == 'claude':
+            return f'<a href="#project-claude">{e(PROJECT_NAME[k])}</a>'
+        return f'<a href="#project-{k}">{e(PROJECT_NAME[k])}</a>'
+    def where(used):
+        if used is None:
+            return '<span class="stack-status preferred">Preferred for new work</span>'
+        return '<span class="stack-status">Used in</span> ' + ', '.join(ref(k) for k in used)
+    blocks = []
+    for key, title, intro, rows in STACK:
+        items = ''.join(f'<li><p class="stack-tool">{e(tool)}</p><p class="stack-how">{e(how)}</p><p class="stack-where">{where(used)}</p></li>'
+                        for tool, how, used in rows)
+        blocks.append(f'<section class="block" id="{key}" aria-labelledby="{key}-title"><h2 id="{key}-title">{e(title)}</h2>'
+                      f'<div class="block-body"><p>{e(intro)}</p><ul class="stack-rows">{items}</ul></div></section>')
+    flow = ('<ol class="flow" aria-label="Diagram: the layers of a product, from interface to agents">'
+            + ''.join(f'<li><strong>{e(t)}</strong><span>{e(d)}</span></li>' for t, d in STACK_FLOW) + '</ol>')
+    projects = ''.join(
+        f'<li class="project-row" id="project-{k}"><p class="stack-tool">{e(n)}</p><p class="stack-how">{e(d)}'
+        + (f' <a href="{CLAUDE_MODS}">Mods on GitHub</a>' if k == 'claude' else '')
+        + f'</p>{tags(t)}</li>' for k, n, d, t in PROJECTS)
+    short = {'languages': 'Languages', 'frontend': 'Frontend', 'backend': 'Backend', 'data': 'Data', 'messaging': 'Messaging',
+             'mobile': 'Mobile', 'testing': 'Testing', 'cloud': 'Cloud', 'operations': 'Security', 'ai': 'AI'}
+    page_index = ('<li><a href="#overview">Overview</a></li>'
+                  + ''.join(f'<li><a href="#{key}">{short[key]}</a></li>' for key, _, _, _ in STACK)
+                  + '<li><a href="#more-projects">More projects</a></li>')
+    body = f'''<main id="content">
+<div class="wrap">
+<section class="intro stack-intro" aria-labelledby="title">
+<div class="intro-text">
+<p class="eyebrow">Technical stack</p>
+<h1 id="title">How I build full-stack products</h1>
+<p class="lead">Every layer I work in, from the interface to the agents that help build and run it. Each tool says how I use it and where: a link takes you to a product, or to a project further down this page.</p>
+<p class="lead">Tools marked <span class="stack-status preferred">Preferred for new work</span> are my choices for new projects that are not yet in my own work.</p>
+</div>
+</section>
+</div>
+<nav class="page-index" aria-label="On this page"><div class="wrap"><ol>{page_index}</ol></div></nav>
+<div class="wrap">
+<section class="block" id="overview" aria-labelledby="overview-title"><h2 id="overview-title">End to end</h2><div class="block-body"><p>The same layers recur in every product. This is how a request travels through them, and how the products get built and kept running.</p>{flow}</div></section>
+{''.join(blocks)}
+<section class="block" id="more-projects" aria-labelledby="more-projects-title"><h2 id="more-projects-title">More projects</h2><div class="block-body"><p>Projects I have built that do not have a product page yet. Their source is private; a supervised review can be arranged.</p><ul class="stack-rows project-rows">{projects}</ul></div></section>
+</div>
+</main>
+'''
+    return head('Stack · Rami Halabi', 'The full-stack tools Rami Halabi uses and prefers, from interface to AI agents, with how each is used and the projects that use it.', 0) + body + foot(0)
+
 (ROOT / 'index.html').write_text(index_page())
+(ROOT / 'stack.html').write_text(stack_page())
 order = [p for key, _, _ in AREAS for p in PRODUCTS if p['area'] == key]
 for i, p in enumerate(order):
     (ROOT / 'projects' / f'{p["slug"]}.html').write_text(product_page(p, order[i - 1], order[(i + 1) % len(order)]))
-print('wrote', 1 + len(order), 'pages')
+print('wrote', 2 + len(order), 'pages')

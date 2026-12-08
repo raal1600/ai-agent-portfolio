@@ -37,7 +37,7 @@ jobs:
       - name: Collect only the public files
         run: |
           mkdir pages-dist
-          cp -R index.html assets projects evidence pages-dist/
+          cp -R index.html stack.html assets projects evidence pages-dist/
 
       - name: Upload the site
         uses: actions/upload-pages-artifact@v4
